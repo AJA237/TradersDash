@@ -1,0 +1,12 @@
+@import './tradenote-base.css';
+@import './tradenote-theme.css';
+
+body {
+  background-color: var(--black-bg-0);
+  color: var(--white-87);
+}
+
+a {
+  text-decoration: none;
+}
+
